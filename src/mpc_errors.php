@@ -16,8 +16,9 @@
   *
   * @copyright 2017-2025 Mootly Obviate
   * @package   mooseplum/php_classes/errors
-  * @version   1.0.1
+  * @version   1.0.2
   * --- Revision History ------------------------------------------------------ *
+  * 2025-09-23 | Updated re: deprecation of get_class and get_method..
   * 2025-04-17 | Interface updated for PHP 8.4 deprecrations re: implicit null.
   * 2022-07-01 | New PHP 8.0 version ready.
   * --------------------------------------------------------------------------- */
@@ -67,7 +68,7 @@ class mpc_errors implements mpi_errors {
   public function __construct(?array $pList=null, bool $pReplace=false, int $pCache = 100) {
 # Constructor does not return values.
 # Remember to check getStatus for errors
-    $this->iName    = get_class().'_'.self::$iCount++;
+    $this->iName    = __CLASS__.'_'.self::$iCount++;
     $tMethod        = $this->iName.'::'.__METHOD__;
     if ($pList) {
       $this->response['success'] = $this->addStatusCodes($pList, $pReplace);

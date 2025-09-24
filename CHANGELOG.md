@@ -2,7 +2,13 @@
 
 For [MoosePlum Error Management Class](https://github.com/Mootly/mp_errors).
 
-## 1.0.1 — 2025/04-17
+## 1.0.2 — 2025/09/23
+
+### Changed
+
+* Method calls `get_class()` and`'get_method ()` with no argument deprecated. Replaced wih `__CLASS__` and `__METHOD__`.
+
+## 1.0.1 — 2025/04/17
 
 ### Changed
 
