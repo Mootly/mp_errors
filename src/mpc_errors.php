@@ -80,7 +80,7 @@ class mpc_errors implements mpi_errors {
     } else {
       $this->response['success'] = $this->setStatus('mpe_param01', $tMethod);
     }
-    return true;
+    return;
   }
 # *** END constructor --------------------------------------------------------- *
 #
